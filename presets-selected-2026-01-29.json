@@ -1,0 +1,71 @@
+[
+  {
+    "createdAt": 1769727012152,
+    "description": "Testing preset 1",
+    "id": "1769727012151-bz9wv4r",
+    "name": "Test 1",
+    "parameters": [
+      {
+        "id": "1769726964590-g6jzjg5",
+        "key": "some_string_key",
+        "primitiveType": "string",
+        "type": "queryParam",
+        "value": "some_string_value"
+      },
+      {
+        "id": "1769726989615-d76wwur",
+        "key": "some_bool_key",
+        "primitiveType": "boolean",
+        "type": "cookie",
+        "value": "true"
+      }
+    ],
+    "updatedAt": 1769727012152
+  },
+  {
+    "createdAt": 1769727016191,
+    "description": "Testing preset 2",
+    "id": "1769727016191-738yg7w",
+    "name": "Test 2",
+    "parameters": [
+      {
+        "id": "1769727016191-do2vnyc",
+        "key": "some_string_key",
+        "primitiveType": "string",
+        "type": "queryParam",
+        "value": "some_string_value"
+      },
+      {
+        "id": "1769727016191-9wcxo1w",
+        "key": "some_bool_key",
+        "primitiveType": "boolean",
+        "type": "cookie",
+        "value": "true"
+      }
+    ],
+    "updatedAt": 1769727033799
+  },
+  {
+    "createdAt": 1769727017670,
+    "description": "Testing preset 3",
+    "id": "1769727017670-3u65b6c",
+    "name": "Test 3",
+    "parameters": [
+      {
+        "id": "1769727017670-uy2u408",
+        "key": "some_string_key",
+        "primitiveType": "string",
+        "type": "queryParam",
+        "value": "some_string_value"
+      },
+      {
+        "id": "1769727017670-8tjggcb",
+        "key": "some_bool_key",
+        "primitiveType": "boolean",
+        "type": "cookie",
+        "value": "true"
+      }
+    ],
+    "updatedAt": 1769727041221
+  }
+]
